@@ -1,5 +1,5 @@
 //  versão do cache 
-const CACHE_NAME = "AppFidelidade-Controle-v8";
+const CACHE_NAME = "AppFidelidade-Controle-v9";
 
 // Acesso Offline
 const arquivosOffline = [
